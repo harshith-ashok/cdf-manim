@@ -1,0 +1,20 @@
+1
+00:00:01,200 --> 00:00:03,790
+If one tends to increase when the
+
+2
+00:00:03,890 --> 00:00:07,052
+other increases, we get an upward shape.
+
+3
+00:00:07,150 --> 00:00:09,210
+This is positive direction.
+
+4
+00:00:10,150 --> 00:00:13,626
+Rotate the cloud, and the relationship flips.
+
+5
+00:00:13,716 --> 00:00:16,832
+Now one goes up while the other goes down.
+

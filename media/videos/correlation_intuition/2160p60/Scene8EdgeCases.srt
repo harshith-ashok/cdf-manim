@@ -1,0 +1,24 @@
+1
+00:00:01,200 --> 00:00:05,444
+At one extreme, every point lies on an increasing line.
+
+2
+00:00:07,600 --> 00:00:11,772
+At the other extreme, the line tilts downward perfectly.
+
+3
+00:00:12,000 --> 00:00:14,582
+And if the cloud is symmetric with
+
+4
+00:00:14,682 --> 00:00:17,660
+no direction, correlation is near zero.
+
+5
+00:00:18,600 --> 00:00:21,595
+So correlation is not just a formula.
+
+6
+00:00:21,695 --> 00:00:24,356
+It is geometry becoming a number.
+

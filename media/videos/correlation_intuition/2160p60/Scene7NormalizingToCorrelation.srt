@@ -1,0 +1,16 @@
+1
+00:00:01,200 --> 00:00:04,844
+Covariance catches direction and strength, but
+
+2
+00:00:04,944 --> 00:00:07,124
+units can stretch its value.
+
+3
+00:00:07,216 --> 00:00:11,796
+If x is measured in larger units, covariance inflates.
+
+4
+00:00:12,016 --> 00:00:17,580
+So we divide by both spreads. That gives a unit free agreement score.
+

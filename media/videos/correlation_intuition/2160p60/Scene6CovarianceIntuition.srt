@@ -1,0 +1,16 @@
+1
+00:00:01,200 --> 00:00:05,660
+To measure co movement, center everything around the means.
+
+2
+00:00:07,100 --> 00:00:11,440
+If both deviations share a sign, they support each other.
+
+3
+00:00:11,533 --> 00:00:15,417
+Opposite signs push the total in the negative direction.
+
+4
+00:00:15,733 --> 00:00:18,609
+This average product is covariance.
+

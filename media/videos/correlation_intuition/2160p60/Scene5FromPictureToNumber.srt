@@ -1,0 +1,20 @@
+1
+00:00:01,200 --> 00:00:03,830
+Pictures are powerful, but we also
+
+2
+00:00:03,930 --> 00:00:07,124
+need one number to compare relationships.
+
+3
+00:00:07,216 --> 00:00:12,252
+This suggests we need a metric, not just a visual impression.
+
+4
+00:00:12,350 --> 00:00:14,412
+A scale from minus one to one
+
+5
+00:00:14,512 --> 00:00:17,842
+would capture direction and strength together.
+

@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/34461856_625709852_3464858018.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_3223906534_3739737018.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_2596069772_2961409614.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_200601253_3976822950.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_577016839_1872189224.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_3889352339_682597128.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_4247107814_3780358038.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_3670951006_2354187243.mp4'
+file 'file:/Users/harshith/Dev/Uni/cdf/media/videos/correlation_intuition/2160p60/partial_movie_files/Scene7NormalizingToCorrelation/3166950890_3794933938_2455374383.mp4'

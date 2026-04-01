@@ -1,0 +1,20 @@
+1
+00:00:01,200 --> 00:00:06,164
+What does related even mean when we look at two variables together?
+
+2
+00:00:06,250 --> 00:00:11,094
+First, a cloud with no visible direction. Just points.
+
+3
+00:00:11,183 --> 00:00:14,083
+Notice how your eye cannot pick a trend.
+
+4
+00:00:15,183 --> 00:00:20,099
+Now keep the same idea of a cloud, but let it lean upward.
+
+5
+00:00:20,183 --> 00:00:23,395
+Now the shape itself starts telling a story.
+

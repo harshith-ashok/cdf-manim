@@ -1,0 +1,40 @@
+1
+00:00:01,200 --> 00:00:04,028
+A scatter plot is built pair by pair.
+
+2
+00:00:04,116 --> 00:00:07,520
+Take one observed pair and place it as a point.
+
+3
+00:00:07,616 --> 00:00:11,020
+Take one observed pair and place it as a point.
+
+4
+00:00:11,116 --> 00:00:14,520
+Take one observed pair and place it as a point.
+
+5
+00:00:14,616 --> 00:00:18,020
+Take one observed pair and place it as a point.
+
+6
+00:00:18,116 --> 00:00:21,520
+Take one observed pair and place it as a point.
+
+7
+00:00:21,616 --> 00:00:25,020
+Take one observed pair and place it as a point.
+
+8
+00:00:25,116 --> 00:00:28,520
+Take one observed pair and place it as a point.
+
+9
+00:00:28,616 --> 00:00:32,020
+Take one observed pair and place it as a point.
+
+10
+00:00:32,116 --> 00:00:36,120
+As more samples arrive, the pattern becomes visible.
+
