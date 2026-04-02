@@ -1,0 +1,16 @@
+1
+00:00:01,200 --> 00:00:06,572
+What if correlation is not a formula first, but a shape you can see?
+
+2
+00:00:06,666 --> 00:00:10,541
+In this journey, we start with scatter plots and end
+
+3
+00:00:10,641 --> 00:00:13,598
+with a scale from minus one to plus one.
+
+4
+00:00:13,683 --> 00:00:18,479
+Let us build the idea from intuition, one scene at a time.
+
